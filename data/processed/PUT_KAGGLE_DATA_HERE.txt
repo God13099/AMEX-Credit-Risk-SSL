@@ -1,0 +1,7 @@
+[DATA DIRECTORY]
+Due to GitHub size limits, the large processed files are not included in this repository.
+
+Please download the following files from Kaggle (https://www.kaggle.com/datasets/jasmincao/amex-rigorous-ssl-features) and place them in this folder:
+1. train_data_rigorous.bin (5.7 GB)
+2. train_final_clean_rigorous.parquet
+3. train_sequence_grouped_rigorous.parquet
